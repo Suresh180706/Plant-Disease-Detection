@@ -1,0 +1,8 @@
+Metric,Value
+Test Accuracy (%),93.14310513182164
+Macro Precision (%),92.54614112048569
+Macro Recall (%),92.189184342387
+Macro F1-score (%),92.00884817393906
+Weighted Precision (%),93.69114644489429
+Weighted Recall (%),93.14310513182164
+Weighted F1-score (%),93.12043725032109

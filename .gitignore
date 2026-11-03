@@ -1,0 +1,43 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset
+Plant_leave_diseases_dataset_with_augmentation/
+
+# IDE files
+.vscode/
+.idea/
+
+# Old experimental results
+results/
+results_grouped/
+
+# Temporary inspection images
+similarity_check/inspection/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+# Dataset archive
+Plant_Disease_Dataset.zip
+
+# Local dataset
+Plant_leave_diseases_dataset_with_augmentation/
+
+# Original machine-specific split files
+dataset_splits.json
+dataset_splits_grouped.json
+dataset_splits_verified.json
+
+# Local audit containing absolute paths
+dataset_grouping_audit.json
