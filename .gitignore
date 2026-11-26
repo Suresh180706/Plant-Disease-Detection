@@ -23,6 +23,7 @@ similarity_check/inspection/
 *.log
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Secrets
 .env

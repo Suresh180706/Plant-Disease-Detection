@@ -1,0 +1,12 @@
+Image,Actual Class,Predicted Class,Confidence (%),Healthy Predicted,Correct
+apple1.jpg,Apple___healthy,Apple___healthy,93.3,True,True
+apple2.webp,Apple___healthy,Background_without_leaves,56.5,False,False
+apple5.jpg,Apple___healthy,Raspberry___healthy,85.97,True,False
+pepper1.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",79.8,True,True
+pepper3.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",90.71,True,True
+pepper4.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",45.88,True,True
+pepper5.webp,"Pepper,_bell___healthy","Pepper,_bell___healthy",97.08,True,True
+tomato1.jpg,Tomato___healthy,Raspberry___healthy,72.18,True,False
+tomato3.webp,Tomato___healthy,Corn___healthy,13.51,True,False
+tomato4.jpg,Tomato___healthy,Tomato___Late_blight,40.41,False,False
+tomato5.jpg,Tomato___healthy,Grape___healthy,23.1,True,False

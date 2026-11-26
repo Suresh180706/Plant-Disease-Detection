@@ -1,0 +1,9 @@
+Metric,Value
+Test Accuracy (%),99.7830096560703
+Healthy Classes Accuracy (%),99.92777175875767
+Macro Precision (%),99.74218029154295
+Macro Recall (%),99.7515298206331
+Macro F1-score (%),99.74635970056485
+Weighted Precision (%),99.78425989633088
+Weighted Recall (%),99.7830096560703
+Weighted F1-score (%),99.78325699610829

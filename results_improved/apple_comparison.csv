@@ -1,0 +1,4 @@
+Image,Filename,Width,Height,Average R,Average G,Average B,Prediction,Confidence (%)
+Original PlantVillage,apple_original.JPG,256,256,79.91,89.82,89.87,Apple___healthy,95.06
+Downloaded Apple,apple_downloaded.jpg,540,360,193.79,207.84,180.17,Apple___healthy,94.0
+Cropped Apple,apple_cropped.jpg,128,128,193.56,207.59,179.79,Apple___healthy,56.04
